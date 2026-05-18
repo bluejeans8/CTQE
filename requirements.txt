@@ -1,0 +1,5 @@
+pyserini
+tiktoken
+gensim
+nltk
+tqdm

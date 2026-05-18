@@ -1,0 +1,39 @@
+# Generated outputs.
+outputs/
+
+# Local corpora and downloaded benchmark datasets.
+data/datasets/
+
+# Expansion JSONL files under data/expansion_data/ are tracked.
+
+# Legacy generated outputs.
+indexes/
+pretokenized_docs/
+query_word.tsv
+query_subword.tsv
+runs/
+*/multifield_docs.jsonl
+
+# Python cache.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments.
+.conda/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
